@@ -1,0 +1,37 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Large model weights & built APKs (GitHub rejects files > 100 MB)
+*.onnx
+*.onnx.data
+*.apk
+*.aab
+/models/
+test_audio/real/*.wav
+test_audio/fake/*.wav
+
+# Flutter / Dart build artifacts
+deepfake_detector_app/build/
+deepfake_detector_app/.dart_tool/
+deepfake_detector_app/.flutter-plugins*
+deepfake_detector_app/.packages
+deepfake_detector_app/pubspec.lock
+
+# Android local / Gradle artifacts
+deepfake_detector_app/android/.gradle/
+deepfake_detector_app/android/build/
+deepfake_detector_app/android/local.properties
+deepfake_detector_app/android/app/src/main/assets/*.onnx
+deepfake_detector_app/android/key.properties
+*.jks
+*.keystore
+
+# IDE / OS
+.vscode/
+.idea/
+*.iml
+Thumbs.db
+Desktop.ini
